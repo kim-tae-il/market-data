@@ -1,0 +1,130 @@
+{
+  "updated": "2026-12-26T22:06:10.119Z",
+  "items": [
+    {
+      "key": "usdkrw",
+      "label": "원/달러",
+      "value": "1,332.78",
+      "unit": "원",
+      "pct": -0.02,
+      "stale": false
+    },
+    {
+      "key": "gold",
+      "label": "금",
+      "value": "585,977",
+      "unit": "원/돈 (국제시세 환산)",
+      "sub": "$3,646.7/oz",
+      "pct": 0,
+      "stale": false
+    },
+    {
+      "key": "kospi",
+      "label": "코스피",
+      "value": "5,246.43",
+      "unit": "",
+      "pct": 0.44,
+      "stale": false
+    },
+    {
+      "key": "kosdaq",
+      "label": "코스닥",
+      "value": "737.23",
+      "unit": "",
+      "pct": -0.45,
+      "stale": false
+    },
+    {
+      "key": "nasdaq",
+      "label": "나스닥",
+      "value": "25,187.15",
+      "unit": "",
+      "pct": 0.63,
+      "stale": false
+    },
+    {
+      "key": "spx",
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "unit": "",
+      "pct": 0.71,
+      "stale": false
+    },
+    {
+      "key": "us:AAPL",
+      "label": "애플",
+      "value": "$345.67",
+      "unit": "",
+      "pct": 0.95,
+      "stale": false,
+      "mine": true
+    },
+    {
+      "key": "us:NVDA",
+      "label": "엔비디아",
+      "value": "$141.83",
+      "unit": "",
+      "pct": 0.72,
+      "stale": false,
+      "mine": true
+    },
+    {
+      "key": "us:TSLA",
+      "label": "테슬라",
+      "value": "$393.52",
+      "unit": "",
+      "pct": -0.13,
+      "stale": false,
+      "mine": true
+    },
+    {
+      "key": "kr:005930",
+      "label": "삼성전자",
+      "value": "183,700",
+      "unit": "원",
+      "pct": 1.6,
+      "stale": false,
+      "mine": true
+    },
+    {
+      "key": "kr:000660",
+      "label": "SK하이닉스",
+      "value": "1,178,000",
+      "unit": "원",
+      "pct": 0.08,
+      "stale": false,
+      "mine": true
+    }
+  ],
+  "quotes": {
+    "fx": 1332.78,
+    "goldPerG": 156261,
+    "us": {
+      "AAPL": {
+        "price": 345.67,
+        "pct": 0.95
+      },
+      "NVDA": {
+        "price": 141.83,
+        "pct": 0.72
+      },
+      "TSLA": {
+        "price": 393.52,
+        "pct": -0.13
+      }
+    },
+    "kr": {
+      "005930": {
+        "price": 183700,
+        "pct": 1.6,
+        "symbol": "005930.KS"
+      },
+      "000660": {
+        "price": 1178000,
+        "pct": 0.08,
+        "symbol": "000660.KS"
+      }
+    }
+  },
+  "errors": {}
+}
